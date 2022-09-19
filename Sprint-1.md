@@ -3,12 +3,18 @@ The main focus of sprint 1 is to get the development environment setup and be ab
 
 ## Table of Contents
 * [Sprint Inception](sprint-inception)
+    * [Planning Poker Results](planning-poker-results)
     * [Requirements](requirements)
+        * [User Story](user-story)
 * [Sprint Elaboration](sprint-elaboration)
 
 
 ## Sprint Inception
+### Planning Poker Results
 ### Requirements
+#### User Story
+#### Backlog
+
 
 ## Sprint Elaboration
 
