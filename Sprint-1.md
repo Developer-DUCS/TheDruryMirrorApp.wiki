@@ -12,9 +12,9 @@ The main focus of sprint 1 is to get the development environment setup and be ab
 ## Sprint Inception
 ### Planning Poker Results
 ### Requirements
-#### User Story
-The user story chosen for sprint 1 is: 
-#### Backlog
+    ### User Story
+    The user story chosen for sprint 1 is: 
+    ### Backlog
 
 
 ## Sprint Elaboration
