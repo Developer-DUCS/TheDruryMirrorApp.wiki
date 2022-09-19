@@ -17,6 +17,13 @@ The main focus of sprint 1 is to get the development environment setup and be ab
 ### User Story
 The user story chosen for sprint 1 is: 
 ### Backlog
+| Label        | User Story |
+| -----------  | --------- |
+| View an article | As a *Reader* I want to be able to view an article in the app. |
+| Write an article | As a *Writer* I want to be able to write an article in the portal. |
+| Edit an article | As an *Editor* I want to be able to edit an article in the portal. |
+| Publish an article | As an *Admin* I want to be able to publish an article. |
+
 
 ### Sprint 1 Use Case Diagram
 
