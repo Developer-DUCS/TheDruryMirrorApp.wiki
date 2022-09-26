@@ -1,4 +1,7 @@
+<img align="right" src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/LogoSmall.png">   
+
 # Welcome to The Drury Mirror App Wiki!
+
 
 ## Project Description
 The Drury Mirror App is a customer-facing mobile app used to fetch data from the Drury Mirror Website and deliver articles written by the Drury Mirror to users on the app.
