@@ -34,6 +34,7 @@ The user story chosen for sprint 1 is: *As a Reader I want to be able to view an
 * **Admin** - A Drury Mirror employee, who can write, edit and publish articles.  
 
 ## Sprint 1 Architecture 
+<img  src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/use_case_diagram.PNG" style="margin-left: 0px;" alt="Sprint 1, Use case diagram">
 
 
 # Sprint Elaboration
