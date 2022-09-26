@@ -7,6 +7,7 @@ The main focus of sprint 1 is to get the development environment set up and be a
 >    * [Requirements](#requirements)
 >        * [User Story](#user-story)
 >        * [Backlog](#backlog)
+>        * [Use Case Diagram](#sprint-1-use-case-diagram)
 >* [Sprint Elaboration](#sprint-elaboration)
 
 
