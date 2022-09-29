@@ -39,4 +39,6 @@ The initial architecture for the communication between the *App*, the *Portal* a
 The word *website* refers to the *Portal*.  
 <img width="500" src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/PortalArchitecture.png" alt="Sprint 1, Portal architecture">
 
+## Sprint 1 Overview
+
 
