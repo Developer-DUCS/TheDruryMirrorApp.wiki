@@ -9,4 +9,4 @@ The main focus of Sprint 2 is get a mySQL database connection established and th
 >        * [Use Case Diagram](#sprint-2-use-case-diagram)
 >        * [Actor Details](#actor-details)
 >    * [Architecture](#sprint-2-architecture)
->* [Sprint 2 Overview](#sprint-2-overview)
+>* [Sprint Overview](#sprint-2-overview)
