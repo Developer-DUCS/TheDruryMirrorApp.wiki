@@ -3,14 +3,13 @@ The main focus of sprint 1 is to get the development environment set up and be a
 
 # Table of Contents
 >* [Sprint Inception](#sprint-inception)
->    * [Planning Poker Results](#planning-poker-results)
 >    * [Requirements](#requirements)
 >        * [User Story](#user-story)
 >        * [Backlog](#backlog)
 >        * [Use Case Diagram](#sprint-1-use-case-diagram)
 >        * [Actor Details](#actor-details)
 >    * [Architecture](#sprint-1-architecture)
->* [Sprint Elaboration](#sprint-elaboration)
+>* [Sprint Overview](#sprint-overview)
 
 ## Requirements
 
