@@ -12,10 +12,6 @@ The main focus of sprint 1 is to get the development environment set up and be a
 >    * [Architecture](#sprint-1-architecture)
 >* [Sprint Elaboration](#sprint-elaboration)
 
-
-# Sprint Inception
-## Planning Poker Results
-
 ## Requirements
 
 ### User Story
@@ -42,8 +38,5 @@ The user story chosen for sprint 1 is: *As a Reader I want to be able to view an
 The initial architecture for the communication between the *App*, the *Portal* and the *Database*.  
 The word *website* refers to the *Portal*.  
 <img width="500" src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/PortalArchitecture.png" alt="Sprint 1, Portal architecture">
-
-
-# Sprint Elaboration
 
 
