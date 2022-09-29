@@ -35,9 +35,13 @@ The user story chosen for sprint 1 is: *As a Reader I want to be able to view an
 
 ## Sprint 1 Architecture 
 The initial architecture for the communication between the *App*, the *Portal* and the *Database*.  
-The word *website* refers to the *Portal*.  
+The word *website* refers to the *Portal*. 
+ 
 <img width="500" src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/PortalArchitecture.png" alt="Sprint 1, Portal architecture">
 
 ## Sprint 1 Overview
+
+<src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirror/documentation/PortalArchiture.png">
+
 
 
