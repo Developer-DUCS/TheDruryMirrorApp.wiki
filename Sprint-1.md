@@ -41,7 +41,7 @@ The word *website* refers to the *Portal*.
 
 ## Sprint 1 Overview
 
-<href src="https://github.com/Developer-DUCS/TheDruryMirrorApp/blob/documentation/DruryMirror_-_Sprint_1.pdf">
+["https://github.com/Developer-DUCS/TheDruryMirrorApp/blob/documentation/DruryMirror_-_Sprint_1.pdf"]
 
 
 
