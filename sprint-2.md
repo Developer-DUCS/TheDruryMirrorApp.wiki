@@ -10,3 +10,18 @@ The main focus of Sprint 2 is get a mySQL database connection established and th
 >        * [Actor Details](#actor-details)
 >    * [Architecture](#sprint-2-architecture)
 >* [Sprint Overview](#sprint-2-overview)
+
+## Requirements
+
+### User Story
+The user story chosen for sprint 2 is *As a Writer I want to be able to write an article and save as a draft*.  
+
+### Sprint 2 Use Case Diagram
+
+
+## Architecture
+### Flow Chart
+
+### Data Design
+
+## Sprint Overview
