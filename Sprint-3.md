@@ -34,7 +34,8 @@ The mobile design of the Drury Mirror app had several iterations.
 
 First Design
 
-![First Mobile Design](https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/MobileDesign.gif)
+<img src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/MobileDesign.gif" width="300" height="800"/>
+
 - The first mobile design had a layout inspired by New York Time's design. The design drew inspiration from several different UI designs of news apps on Dribbble.com.
 
 Second Design
