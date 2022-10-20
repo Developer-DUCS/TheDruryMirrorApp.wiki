@@ -20,7 +20,7 @@ Frontend
 
 ### Web Design
 
-<img src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/Web.gif" width="700" height="550"/>
+<img src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/Web.gif" width="800" height="520"/>
 
 The animated gif above details the UI design for these screens/pages:
 - Article List
