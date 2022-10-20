@@ -33,9 +33,16 @@ The animated gif above details the UI design for these screens/pages:
 The mobile design of the Drury Mirror app had several iterations. 
 
 First Design
+
 ![First Mobile Design](https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/MobileDesign.gif)
 - The first mobile design had a layout inspired by New York Time's design. The design drew inspiration from several different UI designs of news apps on Dribbble.com.
 
 Second Design
+
 ![Second Design](https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/MobileDesign2-Words.gif)
 - The second mobile design followed a container-like layout, including the featured image which was forgotten on the first design. This design drew inspiration primarily from BBC's mobile app.
+
+Third Design
+
+![Third Mobile Design](https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/MobileDesign3.gif)
+- The third and close-to-final mobile design of the Drury Mirror App moved the navigation menu from the top to the bottom for a better user experience, since it's closer to their thumbs. The words were replaced with recognizable icons.
