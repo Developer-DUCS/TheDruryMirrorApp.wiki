@@ -11,3 +11,9 @@ Backend
 
 Frontend
 - As an Editor I want to give feedback to a saved draft.
+
+## Switching the Web Portal from React Native to Next.JS
+
+## API Flow Chart
+
+## UI Design Iterations
