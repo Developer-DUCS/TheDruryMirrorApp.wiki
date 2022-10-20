@@ -21,7 +21,12 @@ Frontend
 ### Web Design
 
 ![Animated gif of the Web Portal's user interface](https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/Web.gif)
-* Subject to change.
+
+The animated gif above details the UI design for these screens/pages:
+- Article List
+- Article Writing (Writer's View)
+- Article Writing (Copyeditor's View)
+- Article Writing (Admin's View)
 
 ### Mobile Design
 
