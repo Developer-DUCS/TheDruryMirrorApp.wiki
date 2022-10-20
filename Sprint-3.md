@@ -17,3 +17,12 @@ Frontend
 ## API Flow Chart
 
 ## UI Design Iterations
+
+### Web Design
+
+![Animated gif of the Web Portal's user interface](https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/Web.gif)
+* Subject to change.
+
+### Mobile Design
+
+The mobile design of the Drury Mirror app had several iterations. 
