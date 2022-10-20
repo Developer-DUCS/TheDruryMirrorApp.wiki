@@ -8,5 +8,6 @@ Sprint 3 was split into two primary stories. For the back-end, the user story wa
 ### User Story
 Backend
 - As an Editor I want to access a saved draft
+
 Frontend
 - As an Editor I want to give feedback to a saved draft.
