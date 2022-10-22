@@ -13,6 +13,7 @@ Frontend
 - As an Editor I want to give feedback to a saved draft.
 
 ## Switching the Web Portal from React Native to Next.JS
+Taking advise given to the team by Professor Sigman, we looked into moving away from React Native. Since the Web Portal will mainly be used on a browser via a computer there is no reason for it to be compatible with Android and Apple Devices. Because of this we did some research and we found Next.JS, it looked like exactly what we needed. After some experimenting with Next.JS and the Quill editor, which is a Next.JS built in text editor. The team chose to fully convert from React Native for the Web Portal portion of this project. 
 
 ## API Flow Chart
 
