@@ -25,7 +25,7 @@ The user story chosen for sprint 1 is: *As a Reader I want to be able to view an
 
 
 ### Sprint 1 Use Case Diagram
-<img  src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/use_case_diagram.PNG" style="margin-left: 0px;" alt="Sprint 1, Use case diagram">  
+<img  src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/Sprint-1/use_case_diagram.PNG" style="margin-left: 0px;" alt="Sprint 1, Use case diagram">  
 
 ### Actor Details
 * **Reader** - The user that downloaded the app. 
@@ -37,7 +37,7 @@ The user story chosen for sprint 1 is: *As a Reader I want to be able to view an
 The initial architecture for the communication between the *App*, the *Portal* and the *Database*.  
 The word *website* refers to the *Portal*. 
  
-<img width="500" src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/PortalArchitecture.png" alt="Sprint 1, Portal architecture">
+<img width="500" src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/Sprint-1/PortalArchitecture.png" alt="Sprint 1, Portal architecture">
 
 ## Sprint 1 Overview
 
