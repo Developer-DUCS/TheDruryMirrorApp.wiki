@@ -9,3 +9,4 @@ The Drury Mirror App is a customer-facing mobile app used to fetch data from the
 ## Table of Contents
 * [Sprint 1](sprint-1)
 * [Sprint 2](sprint-2)
+* [Sprint 3](sprint-3)
