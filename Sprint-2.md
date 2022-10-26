@@ -17,12 +17,18 @@ The user story chosen for sprint 2 is *As a Writer I want to be able to write an
 
 
 ## Architecture
+For sprint 2 the team decided that the primary architecture was to be built in react-native. The API routes are built with *Node.js*. The server will be a *MySQL* server.  
+
 <img src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/Sprint-2/init.PNG" width="800" height="520"/>
 
 ### Flow Chart
+The flow chart for sprint 2 shows the path that each user will follow while interacting with the web portal.  
+
 <img src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/Sprint-2/flowChart.PNG" width="800" height="520"/>
 
 ### Data Design
+This is the sprint 2 data attributes for the *MySQL* database.  
+
 <img src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/Sprint-2/datadesign.PNG" width="800" height="520"/>
 
 ## Sprint Overview
