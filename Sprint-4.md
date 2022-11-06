@@ -5,6 +5,7 @@ For Sprint 4 there were 2 parts, the back-end team's goal was to add functionall
 >* [Sprint Inception](#sprint-inception)
 >    * [Requirements](#requirements)
 >        * [User Story](#user-story)
+>    * [Changes](#changes)
 >    * [Architecture](#architecture)
 >    * [Flow Chart](#flow-chart)
 >    * [Data Design](#data-design)
