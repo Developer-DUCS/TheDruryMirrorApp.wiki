@@ -8,8 +8,8 @@ Sprint 3 was split into two primary stories. For the back-end, the user story wa
 >        * [User Story](#user-story)
 >    * [Switching the Web Portal from React Native to Next.JS](#switching-the-web-portal-from-react-native-to-next.js)
 >    * [UI Design Iterations](#ui-design-iterations)
->    * [Web Design](#web-design)
->    * [Mobile Design](#mobile-design)
+>        * [Web Design](#web-design)
+>        * [Mobile Design](#mobile-design)
 >* [Sprint Overview](#sprint-overview)
 
 ## Requirements
