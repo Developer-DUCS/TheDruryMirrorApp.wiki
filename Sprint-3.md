@@ -49,5 +49,5 @@ Third Design
 
 - The third and close-to-final mobile design of the Drury Mirror App moved the navigation menu from the top to the bottom for a better user experience, since it's closer to their thumbs. The words were replaced with recognizable icons.
 
-##Sprint 3 Overview
+## Sprint 3 Overview
 [Sprint 3 Overview Slides](https://github.com/Developer-DUCS/TheDruryMirrorApp/blob/documentation/Sprint-3/DruryMirrorSprint3.pdf)
