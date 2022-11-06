@@ -4,7 +4,7 @@ For Sprint 4 there were 2 parts, the back-end team's goal was to add functionall
 # Table of Contents
 >* [Sprint Inception](#sprint-inception)
 >    * [Requirements](#requirements)
->        * [User Story](#user-story's)
+>        * [User Stories](#user-stories)
 >    * [Changes](#changes)
 >    * [Architecture](#architecture)
 >    * [Flow Chart](#flow-chart)
@@ -13,7 +13,7 @@ For Sprint 4 there were 2 parts, the back-end team's goal was to add functionall
 
 ## Requirements
 
-### User Story's
+### User Stories
 The user story chosen for the back-end team's sprint 4 is *As A manager I want to be able to create, delete, and edit users*. And the user story for the front-end team is *As a writer I want be able to writer without my eyes hurting for extended periods of time*.
 
 ## Changes
