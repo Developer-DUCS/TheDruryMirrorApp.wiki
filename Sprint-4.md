@@ -1,6 +1,5 @@
 # Sprint 4
-For Sprint 4 there were 2 parts, the back-end team's goal was to add functionally to all existing buttons and make the Manager Portal completely functional. For the front-end team, their goal was to get the mobile app designed and start styling the web portal. The user stories for Sprint 4 is *As A manager I want to be able to create, delete, and edit users* & *As an Admin, Writer, Copyeditor, I want a presentable web portal to work on* & *As a User, I want to experience a News App with a pleasing user experience*.
-
+For Sprint 4 there were 2 parts, the back-end team's goal was to add functionally to all existing buttons and make the Manager Portal completely functional. For the front-end team, their goal was to get the mobile app designed and start styling the web portal.
 # Table of Contents
 >* [Sprint Inception](#sprint-inception)
 >    * [Requirements](#requirements)
