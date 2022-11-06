@@ -3,6 +3,14 @@
 Sprint 3 was split into two primary stories. For the back-end, the user story was "As an Editor I want to access a saved draft" and for the front-end, it was "As an Editor I want to give feedback to a saved draft."
 
 # Table of Contents
+>* [Sprint Inception](#sprint-inception)
+>    * [Requirements](#requirements)
+>        * [User Story](#user-story)
+>    * [Switching the Web Portal from React Native to Next.JS](#switching-the-web-portal-from-react-native-to-next.js)
+>    * [UI Design Iterations](#ui-design-iterations)
+>    * [Web Design](#web-design)
+>    * [Mobile Design](#mobile-design)
+>* [Sprint Overview](#sprint-overview)
 
 ## Requirements
 ### User Story
