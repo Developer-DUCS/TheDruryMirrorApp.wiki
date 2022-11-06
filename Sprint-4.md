@@ -21,6 +21,8 @@ The sprint 4 data attributes for the *MySQL* database have changed from sprint 3
 ### Added Functionally
 The back-end team added all of the user management functionally for the manager portal. Those functions include, viewing of emails and passwords, changing user roles, switching users from activate to deactive, and deleting users completely. 
 
+<img src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/Sprint-4/managerFunc.PNG" width="800" height="520"/>
+
 Other functional added throughout the pages was mainly making as many of the buttons functioning. These buttons include the *logout*, *write draft*, and *edit article*. All of those buttons work correctly and the only button on the site that has no functionally is the *ready to publish* button.  
 
 ### Web Portal Styling
