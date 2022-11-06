@@ -15,8 +15,6 @@ Frontend
 ## Switching the Web Portal from React Native to Next.JS
 Taking advise given to the team by Professor Sigman, we looked into moving away from React Native. Since the Web Portal will mainly be used on a browser via a computer there is no reason for it to be compatible with Android and Apple Devices. Because of this we did some research and we found Next.JS, it looked like exactly what we needed. After some experimenting with Next.JS and the Quill editor, which is a Next.JS built in text editor. The team chose to fully convert from React Native for the Web Portal portion of this project. 
 
-## API Flow Chart
-
 ## UI Design Iterations
 
 ### Web Design
@@ -50,3 +48,6 @@ Third Design
 <img src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/Sprint-3/MobileDesign3.gif" width="250" height="520"/>
 
 - The third and close-to-final mobile design of the Drury Mirror App moved the navigation menu from the top to the bottom for a better user experience, since it's closer to their thumbs. The words were replaced with recognizable icons.
+
+##Sprint 3 Overview
+[Sprint 3 Overview Slides](https://github.com/Developer-DUCS/TheDruryMirrorApp/blob/documentation/Sprint-2/Drury%20Mirror%20Sprint%202.pdf)
