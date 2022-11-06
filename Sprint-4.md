@@ -15,6 +15,8 @@ For Sprint 4 there were 2 parts, the back-end team's goal was to add functionall
 ### User Story's
 The user story chosen for the back-end team's sprint 4 is *As A manager I want to be able to create, delete, and edit users*. And the user story for the front-end team is *As a writer I want be able to writer without my eyes hurting for extended periods of time*.
 
+## Changes
+
 ### Data Design
 The sprint 4 data attributes for the *MySQL* database have changed from sprint 3. The data type *active* was added for the Manager Portal so they can make users active and deactive.
 
