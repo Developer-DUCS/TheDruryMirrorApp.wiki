@@ -25,6 +25,6 @@ The flow chart for sprint 4 shows the path that each user will follow while inte
 <img src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/Sprint-2/flowChart.PNG" width="800" height="520"/>
 
 ### Data Design
-The sprint 4 data attributes for the *MySQL* database have changed from sprint 3. The data type *active* for the Manager Portal so they can make users active and deactive.
+The sprint 4 data attributes for the *MySQL* database have changed from sprint 3. The data type *active* was added for the Manager Portal so they can make users active and deactive.
 
 ## Sprint Overview
