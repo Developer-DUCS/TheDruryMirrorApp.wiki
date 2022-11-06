@@ -12,19 +12,19 @@ For Sprint 4 there were 2 parts, the back-end team's goal was to add functionall
 
 ## Requirements
 
-### User Story
+### User Story's
 The user story chosen for the back-end team's sprint 4 is *As A manager I want to be able to create, delete, and edit users*. And the user story for the front-end team is *As a writer I want be able to writer without my eyes hurting for extended periods of time*.
-
-
-## Architecture
-For sprint 4 the team decided that the primary architecture was to be built in Next.js. The API routes are built with *Node.js*. The server will be a *MySQL* server.  
-
-### Flow Chart
-The flow chart for sprint 4 shows the path that each user will follow while interacting with the web portal.  
-
-<img src="https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/Sprint-2/flowChart.PNG" width="800" height="520"/>
 
 ### Data Design
 The sprint 4 data attributes for the *MySQL* database have changed from sprint 3. The data type *active* was added for the Manager Portal so they can make users active and deactive.
+
+### Added Functionally
+The back-end team added all of the user management functionally for the manager portal. Those functions include, viewing of emails and passwords, changing user roles, switching users from activate to deactive, and deleting users completely. 
+
+Other functional added throughout the pages was mainly making as many of the buttons functioning. These buttons include the *logout*, *write draft*, and *edit article*. All of those buttons work correctly and the only button on the site that has no functionally is the *ready to publish* button.  
+
+### Web Portal Styling
+
+### Mobile App Design
 
 ## Sprint Overview
