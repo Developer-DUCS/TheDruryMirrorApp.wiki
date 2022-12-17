@@ -9,8 +9,8 @@ The user story for the styling was _As an Editor In Chief, Writer, Copy Editor, 
 The user story for the functionality was _As an Editor In Chief, Writer, Copy Editor, I want to work on a functioning comment-editor._
 
 ### Added Functionally
-- The comment editor and comment viewer
-- Role based filtering of available functionality on the dashboard
+- The comment editor functionality was finished
+- Role based filtering of available functionality on the dashboard was implemented
 ### Web Portal Styling
 
 ## Sprint 5 Overview
