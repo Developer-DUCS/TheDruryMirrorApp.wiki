@@ -25,7 +25,9 @@ Article Writing Page (Sprint 5)
 The User Manager web portal received a massive, much needed styling update. Each user has their own accordion with a drop-down the future manager can click on, then edit the user properties. The future manager can also create new users and delete current users. 
 
 Create New Users
+
 ![Create New User](https://github.com/Developer-DUCS/TheDruryMirrorApp/blob/documentation/Sprint-5/new%20user.png)
 
 Change User Properties
+
 ![Change User Properties](https://github.com/Developer-DUCS/TheDruryMirrorApp/blob/documentation/Sprint-5/User%20Properties.png)
