@@ -11,9 +11,6 @@ The user story for the functionality was _As an Editor In Chief, Writer, Copy Ed
 ### Added Functionally
 - The comment editor functionality was finished
 - Role based filtering of available functionality on the dashboard was implemented
-### Web Portal Styling
-
-## Sprint 5 Overview
 
 ### Article Writing Page
 The article writing page has an updated style to be more user-friendly and aesthetically pleasing, meeting the two story requirements.
