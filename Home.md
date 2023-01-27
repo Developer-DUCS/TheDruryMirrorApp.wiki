@@ -7,9 +7,9 @@
 The Drury Mirror App is a customer-facing mobile app used to fetch data from the Drury Mirror Website and deliver articles written by the Drury Mirror to users on the app.
 
 ## Table of Contents
-* [Sprint 1](sprint-1)
-* [Sprint 2](sprint-2)
-* [Sprint 3](sprint-3)
-* [Sprint 4](sprint-4)
-* [Sprint 5](sprint-5)
-* [Sprint 6](sprint-6)
+* [Sprint 1](sprint-1)'s main focus was getting the emulators working along with getting a general idea of the projects scale.
+* [Sprint 2](sprint-2)'s main focus was getting a database connection in order to save articles.
+* [Sprint 3](sprint-3) is split into two focuses of accessing a saved draft and editing a saved draft.
+* [Sprint 4](sprint-4) is split into two focuses of making the webpage functional and designing the mobile app.
+* [Sprint 5](sprint-5) is split into two focuses of styling the webpage and adding functionality for editors. 
+* [Sprint 6](sprint-6)'s main focus was to achieve a minimum viable product for both the webpage and mobile app.
