@@ -29,6 +29,8 @@ Other functional added throughout the pages was mainly making as many of the but
 
 ### Web Portal Styling
 
+![LoginPage](https://github.com/Developer-DUCS/TheDruryMirrorApp/blob/documentation/Sprint-4/Login%20Page.pnghttps://github.com/Developer-DUCS/TheDruryMirrorApp/blob/documentation/Sprint-4/Login%20Page.png)
+
 ### Mobile App Design
 
 ![Mirror-App](https://github.com/Developer-DUCS/TheDruryMirrorApp/blob/documentation/Sprint-4/Layout%202%20-%20iPhone%20X.png)
