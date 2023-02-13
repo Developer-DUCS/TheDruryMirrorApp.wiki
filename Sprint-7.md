@@ -12,7 +12,7 @@
 ## Mobile App Changes
 - Switched from React Native to Next.JS + Capacitor to maintain a consistent codebase, easier development.
 
-<img src="https://cdn.discordapp.com/attachments/1012009023610048615/1069406139814531112/MobileApp.gif"  width="600">
+<img src="https://cdn.discordapp.com/attachments/1012009023610048615/1069406139814531112/MobileApp.gif"  width="300">
 
 ## Web Portal Changes
 - Prepared password reset functionality
