@@ -11,7 +11,7 @@ Sprint 6's focus was ultimately to achieve a minimum viable product for the web 
 ## Article Lifecycle
 The stage of an article in its specific life cycle is determined by the _status _ data field in its MySQL row. Below is a flow-graph detailing the stages and loops an article may go through. 
 
-[Insert Image Here]
+![styling](https://media-private.canva.com/gYUCg/MAFUgtgYUCg/1/s.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJWF6QO3UH4PAAJ6Q%2F20230215%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20230215T113745Z&X-Amz-Expires=30362&X-Amz-Signature=424cf9032768434e3dc9de0efab23d3658ee66edec5b1b0d2e1ce5f5489f91f7&X-Amz-SignedHeaders=host&response-expires=Wed%2C%2015%20Feb%202023%2020%3A03%3A47%20GMT)
 
 ## New Styling
 The entire web portal's CSS was re-done to give the portal a fresh, modern feel.  
