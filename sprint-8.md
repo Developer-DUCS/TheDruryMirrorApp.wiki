@@ -2,8 +2,8 @@
 
 | User Stories |
 | ----------- |
-| As a Drury Mirror member I want to be able to reset my password |
-| As an student, I want to be able to read current articles on a pleasing app |
+| AAs a writer, copy-editor, and/or editor-in-chief I want my articles to have thumbnails | 
+| As a copy-editor, and/or editor-in-chief, I want to be able to create a comment with a highlight when I edit an article |
 
 ## Added Functionally
 - Preparing for a password reset feature
