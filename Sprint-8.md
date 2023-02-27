@@ -2,7 +2,7 @@
 
 | User Stories |
 | ----------- |
-| AAs a writer, copy-editor, and/or editor-in-chief I want my articles to have thumbnails | 
+| As a writer, copy-editor, and/or editor-in-chief I want my articles to have thumbnails | 
 | As a copy-editor, and/or editor-in-chief, I want to be able to create a comment with a highlight when I edit an article |
 
 ## Added Functionally
