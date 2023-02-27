@@ -8,6 +8,7 @@ The Drury Mirror App is a customer-facing mobile app used to fetch data from the
 
 ## Table of Contents
 * [About Us](about-us)
+  * Team overview.
 * [Sprint 1](sprint-1) 
    * The main focus was getting the emulators working along with getting a general idea of the projects scale.
 * [Sprint 2](sprint-2)
