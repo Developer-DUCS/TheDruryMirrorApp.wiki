@@ -12,7 +12,7 @@ Thomas is a senior at Drury University, with a double major in Software Engineer
 Thomas is also working as a developer on this project.  
 
 ## Developer - Haley Saylor 
-Haley is a <insert year> at Drury University, with a  
+Haley is a sixth year senior at Drury University, with a double major in Software Engineering and Writing, and a minor in Fine Arts.
 
 ## Developer - Samuel Rudqvist
 Samuel is a senior at Drury University, with a major in Software Engineering, and a minor in Cyber-Risk Management.  
