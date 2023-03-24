@@ -27,3 +27,5 @@ The Drury Mirror App is a customer-facing mobile app used to fetch data from the
    * The main focus was to add thumbnail pictures to the mobile app articles and add a forgot password function.
 * [Sprint 9](sprint-9)
    * The main focus is to build a launch able web portal, adding password reset email, and improving the password reset. 
+* [Sprint 10](sprint-10)
+   * The main focus is merge all the working branches to a "Build" branch, add tags, and article filtering. And more styling and bug fixing. 
