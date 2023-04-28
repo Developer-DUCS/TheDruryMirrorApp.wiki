@@ -3,9 +3,17 @@ The page gives instructions on how to setup the 2 different environments. One fo
 
 # Table of Contents
 >* [Development](#development)
->   * [Setup MySQL](#setup-mysql)
+>   * [MySQL Setup](#mysql-setup)
 >* [Production](#production)
 >   * [Ngnix](#ngix)
 >   * [MySQl](#mysql)
 
 ## Development
+
+### MySql Setup
+
+## Production
+
+### Ngnix
+
+### MySQL
