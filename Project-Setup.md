@@ -2,6 +2,7 @@
 The page gives instructions on how to setup the 2 different environments. One for development and one for production.  
 
 # Table of Contents
+>* [Commands](#commands)
 >* [Development](#development)
 >   * [MySQL Setup](#mysql-setup)
 >   * [.env](.env)
@@ -10,6 +11,10 @@ The page gives instructions on how to setup the 2 different environments. One fo
 >   * [PM2](#PM2)
 >   * [MySQl](#mysql)
 >   * [.env](.env)
+
+## Commands
+
+* `npm install --force` (Make sure you are in the drury_mirror_portal folder)
 
 ## Development
 
