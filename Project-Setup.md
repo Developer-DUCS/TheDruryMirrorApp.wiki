@@ -3,23 +3,17 @@ The page gives instructions on how to setup the 2 different environments. One fo
 
 # Table of Contents
 >* [Development](#development)
->   * [Commands](#commands)
 >   * [MySQL Setup](#mysql-setup)
 >   * [.env](.env)
->* [Production](#production)
 >   * [Commands](#commands)
->   * [Ngnix](#ngix)
->   * [PM2](#PM2)
+>* [Production](#production)
 >   * [MySQl](#mysql)
 >   * [.env](.env)
+>   * [Ngnix](#ngix)
+>   * [PM2](#PM2)
+>   * [Commands](#commands)
 
 ## Development
-
-### Commands
-
-Run these commands to start the development build.
-* `npm install --force` (Make sure you are in the drury_mirror_portal folder)
-* `npm run dev`
 
 ### MySql Setup
 
@@ -41,6 +35,12 @@ The .env needs to be put in `/drury_mirror_portal` directory. The file needs to 
 * MYSQL_DB= `<MySQL DATABASE NAME>`
 * MYSQL_PORT= `<MySQL PORT>`
 * MY_ENVIRONMENT= `development`
+
+### Commands
+
+Run these commands to start the development build.
+* `npm install --force` (Make sure you are in the drury_mirror_portal folder)
+* `npm run dev`
 
 ## Production
 
