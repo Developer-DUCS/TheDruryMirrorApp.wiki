@@ -23,7 +23,7 @@ Here is the command to install all the node modules.
 
 ## Commands
 
-Run this command to start the development build
+Run this command to start the development build.
 * `npm run dev`
 
 ### MySql Setup
