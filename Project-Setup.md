@@ -16,15 +16,15 @@ The page gives instructions on how to setup the 2 different environments. One fo
 
 ### .env
 
-NEXTAUTH_URL=http://localhost:3000/
-NEXT_PUBLIC_API_PATH=
-SENDGRID_API_KEY=<sendGrid API Key>
-MYSQL_HOST=<MySQL HOST IP>
-MYSQL_USER=<MySQL USER NAME>
-MYSQL_PASS=<MySQL USER PASSWORD>
-MYSQL_DB=<MySQL DATABASE NAME>
-MYSQL_PORT=<MySQL PORT>
-MY_ENVIRONMENT=development
+* NEXTAUTH_URL=http://localhost:3000/
+* NEXT_PUBLIC_API_PATH=
+* SENDGRID_API_KEY=<sendGrid API Key>
+* MYSQL_HOST=<MySQL HOST IP>
+* MYSQL_USER=<MySQL USER NAME>
+* MYSQL_PASS=<MySQL USER PASSWORD>
+* MYSQL_DB=<MySQL DATABASE NAME>
+* MYSQL_PORT=<MySQL PORT>
+* MY_ENVIRONMENT=development
 
 ## Production
 
