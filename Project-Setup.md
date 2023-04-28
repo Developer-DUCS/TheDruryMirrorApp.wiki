@@ -16,7 +16,7 @@ The page gives instructions on how to setup the 2 different environments. One fo
 
 ### .env
 
-* NEXTAUTH_URL=http://localhost:3000/* 
+* NEXTAUTH_URL= `<http://localhost:3000/>`
 * NEXT_PUBLIC_API_PATH= `<Leave blank>`
 * SENDGRID_API_KEY= `<sendGrid API Key>`
 * MYSQL_HOST= `<MySQL HOST IP>`
@@ -34,7 +34,7 @@ The page gives instructions on how to setup the 2 different environments. One fo
 
 ### .env
 
-* NEXTAUTH_URL=http://localhost:3000/* 
+* NEXTAUTH_URL= `<http://localhost:3000/>`
 * NEXT_PUBLIC_API_PATH= `<Leave blank>`
 * SENDGRID_API_KEY= `<sendGrid API Key>`
 * MYSQL_HOST= `<MySQL HOST IP>`
