@@ -11,12 +11,10 @@
 ## Web Portal - Tags
 - Added a tags drop down in the Editor and Chief article list, so then tags can be picked for each article
 
-Add image
 
 ## Web Portal - Published/Unpublished 
 - Added a drop down to filter through the published articles and the unpublished ones. Also gave the functionality to unpublished or take down an article after it has been published.
 
-Add image
 
 ## Web Portal - Password Reset
 - Had some issues with SendGrid, but it was resolved and now working on completing the functionality from Sprint 9.
