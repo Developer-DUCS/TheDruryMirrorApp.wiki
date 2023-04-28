@@ -4,9 +4,11 @@ The page gives instructions on how to setup the 2 different environments. One fo
 # Table of Contents
 >* [Commands](#commands)
 >* [Development](#development)
+>   * [Commands](#commands)
 >   * [MySQL Setup](#mysql-setup)
 >   * [.env](.env)
 >* [Production](#production)
+>   * [Commands](#commands)
 >   * [Ngnix](#ngix)
 >   * [PM2](#PM2)
 >   * [MySQl](#mysql)
@@ -17,6 +19,10 @@ The page gives instructions on how to setup the 2 different environments. One fo
 * `npm install --force` (Make sure you are in the drury_mirror_portal folder)
 
 ## Development
+
+## Commands
+
+* `npm run dev`
 
 ### MySql Setup
 
@@ -38,6 +44,10 @@ The page gives instructions on how to setup the 2 different environments. One fo
 * MY_ENVIRONMENT= `development`
 
 ## Production
+
+### Commands
+
+* `npm run build`
 
 ### Ngnix
 
