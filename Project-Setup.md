@@ -16,12 +16,14 @@ The page gives instructions on how to setup the 2 different environments. One fo
 
 ## Commands
 
+Here is the command to install all the node modules.
 * `npm install --force` (Make sure you are in the drury_mirror_portal folder)
 
 ## Development
 
 ## Commands
 
+Run this command to start the development build
 * `npm run dev`
 
 ### MySql Setup
@@ -47,6 +49,7 @@ The page gives instructions on how to setup the 2 different environments. One fo
 
 ### Commands
 
+Run this command to start the production build.
 * `npm run build`
 
 ### Ngnix
