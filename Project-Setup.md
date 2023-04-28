@@ -36,7 +36,7 @@ In order for this project to work there must be a MySQL database built with valu
 * Run the `testvalues.sql` file to quickly populate the database
 
 ### .env
-The .env needs to be put in `/drury_mirror/portal` directory. The file needs to contain these elements below with the correct values.
+The .env needs to be put in `/drury_mirror_portal` directory. The file needs to contain these elements below with the correct values.
 * NEXTAUTH_URL= `<http://localhost:3000/>`
 * NEXT_PUBLIC_API_PATH= `<Leave blank>`
 * SENDGRID_API_KEY= `<sendGrid API Key>`
