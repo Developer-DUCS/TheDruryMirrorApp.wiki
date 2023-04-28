@@ -7,12 +7,15 @@ The page gives instructions on how to setup the 2 different environments. One fo
 >   * [.env](.env)
 >* [Production](#production)
 >   * [Ngnix](#ngix)
+>   * [PM2](#PM2)
 >   * [MySQl](#mysql)
 >   * [.env](.env)
 
 ## Development
 
 ### MySql Setup
+
+* Run the mirror.sql file in MySQL workbench and it will build the entire database.
 
 ### .env
 
@@ -30,7 +33,14 @@ The page gives instructions on how to setup the 2 different environments. One fo
 
 ### Ngnix
 
+### PM2
+
+* TODO
+
 ### MySQL
+
+* Login into MySQL server
+* TODO
 
 ### .env
 
