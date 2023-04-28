@@ -21,7 +21,7 @@ Here is the command to install all the node modules.
 
 ## Development
 
-## Commands
+### Commands
 
 Run this command to start the development build.
 * `npm run dev`
