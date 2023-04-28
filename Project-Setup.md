@@ -12,6 +12,8 @@ The page gives instructions on how to setup the 2 different environments. One fo
 >   * [Ngnix](#ngix)
 >   * [PM2](#PM2)
 >   * [Commands](#commands)
+>* [Mobile](#mobile)
+
 
 ## Development
 
