@@ -9,12 +9,10 @@
 - Created Mirror email address, using SendGrid to send created reset password emails
 - Added "Upload Thumbnail" button on the writing articles page
 
-Add Image
 
 ## Mobile App Changes
 - Thumbnail images are now viewable from the mobile article. If an image is not added there is a stock "DU" photo as a place filler
 
-Add Image
 
 ## Web Portal Changes
 - Fixing bugs
