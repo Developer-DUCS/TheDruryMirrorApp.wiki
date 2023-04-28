@@ -28,11 +28,12 @@ Run this command to start the development build.
 
 ### MySql Setup
 
-In order for this project to work there must be a MySQL database built and running. To quickly add test values into the database you can use the `test.values` file. The file already has values in it.
+In order for this project to work there must be a MySQL database built with values and running.
 * Run the `mirror.sql` file in MySQL workbench and it will build the entire database.
 * Rebuild the database
   * Drop the schema in MySQL workbench
   * Rerun the `mirror.sql` file
+* Run the `test.values` file to quickly populate the database
 
 ### .env
 
