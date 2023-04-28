@@ -33,3 +33,5 @@ The Drury Mirror App is a customer-facing mobile app used to fetch data from the
    * The main focus is merge all the working branches to a "Build" branch, add tags, and article filtering. And more styling and bug fixing.
 * [Sprint 11](sprint-11) 
    * Links to the 2 posters, one for CCSC and one for Fusion Day
+* [Mirror BETA](mirror-beta) 
+   * The end product from the Reflecting DUCS of 2022-23 R&D 1 and 2
