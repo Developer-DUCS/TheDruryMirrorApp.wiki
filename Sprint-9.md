@@ -14,7 +14,6 @@
 ## Mobile App Changes
 - Search function for the articles on the mobile app.
 
-Add Image
 
 ## Web Portal Changes
 - Page for password reset and API have been implemented. An email is now sent when the button is pressed.
