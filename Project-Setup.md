@@ -17,8 +17,8 @@ The page gives instructions on how to setup the 2 different environments. One fo
 
 * Run the `mirror.sql` file in MySQL workbench and it will build the entire database.
 * Rebuild the database
-** Drop the schema in MySQL workbench
-** Rerun the `mirror.sql` file
+  * Drop the schema in MySQL workbench
+  * Rerun the `mirror.sql` file
 
 ### .env
 
