@@ -15,7 +15,7 @@ The page gives instructions on how to setup the 2 different environments. One fo
 
 ### MySql Setup
 
-* Run the mirror.sql file in MySQL workbench and it will build the entire database.
+* Run the `mirror.sql` file in MySQL workbench and it will build the entire database.
 
 ### .env
 
@@ -32,6 +32,8 @@ The page gives instructions on how to setup the 2 different environments. One fo
 ## Production
 
 ### Ngnix
+
+* TODO
 
 ### PM2
 
