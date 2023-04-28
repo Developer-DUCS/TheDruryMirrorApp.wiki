@@ -28,6 +28,7 @@ Run this command to start the development build.
 
 ### MySql Setup
 
+In order for this project to work there must be a MySQL database built and running.
 * Run the `mirror.sql` file in MySQL workbench and it will build the entire database.
 * Rebuild the database
   * Drop the schema in MySQL workbench
