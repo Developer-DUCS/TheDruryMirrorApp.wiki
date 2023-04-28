@@ -30,8 +30,8 @@ The .env needs to be put in `/drury_mirror_portal` directory. The file needs to 
 * NEXT_PUBLIC_API_PATH= `<Leave blank>`
 * SENDGRID_API_KEY= `<sendGrid API Key>`
 * MYSQL_HOST= `<MySQL HOST IP>`
-* MYSQL_USER= `<MySQL USER NAME>`
-* MYSQL_PASS= `<MySQL USER PASSWORD>`
+* MYSQL_USER= `<MySQL WORKBENCH USER NAME>`
+* MYSQL_PASS= `<MySQL WORKBENCH USER PASSWORD>`
 * MYSQL_DB= `<MySQL DATABASE NAME>`
 * MYSQL_PORT= `<MySQL PORT>`
 * MY_ENVIRONMENT= `development`
