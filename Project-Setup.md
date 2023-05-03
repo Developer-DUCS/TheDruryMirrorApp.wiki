@@ -105,7 +105,8 @@ Second, set up the project on VSCode or a similar editor.
 
 * [Install VSCode](https://code.visualstudio.com/download)
 * Create a folder where you can access this project
-* Open VScode, Click `Terminal` then `New Terminal`
+* Open VScode, open the folder you just created for the project
+* Click `Terminal` then `New Terminal`
 * Do `gh repo clone Developer-DUCS/TheDruryMirrorApp`
 * Switch to the Mobile-App-Prod branch
 
