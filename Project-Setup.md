@@ -121,6 +121,7 @@ Third, set up the capacitor requirements
 * On Android studio, do a `cold boot` on your Pixel 4 API 33 by going to `device manager`, click the three dots next to your install emulator, then click `cold boot now`
 ![Cold Boot](https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/coldboot.png)
 * The emulator might take a while to load for the first time. Wait for it to load, you can tell when it's done once you see the home screen and wallpaper.
+
 ![Emulator](https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/emulator.png)
 * Go back to your VSCode editor, inside your terminal, run `npm run dev` to start the node server. The node server is required to run the app.
 * Open a new terminal in VSCode, run `npx cap run android` to open the application on your android emulator. Select the emulator you installed, in this case it should be `Pixel_4_API_33`. This setup may take a while, a white screen will appear for a few seconds.
