@@ -84,3 +84,13 @@ Run this command to start the production build.
 ### iOS
 
 ### Android
+* Install [Android Studio](https://developer.android.com/studio)
+* Open Android Studio
+* Open Device Manager
+![device-manager](https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/devicemanager.png)
+* Click "Create Device"
+ * For this example we're using `Pixel 4`, but you should use `Pixel 4 API 33`
+![device-manager-phone](https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/devicemanager-2.png)
+* Click "Next"
+* You should see a list of APIs to install. Click Tiramisu's download button, Tiramisu has an API level of 33 which is what we used for this project.
+![API](https://raw.githubusercontent.com/Developer-DUCS/TheDruryMirrorApp/documentation/download-dm.png)
