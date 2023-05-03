@@ -13,6 +13,8 @@ The page gives instructions on how to setup the 2 different environments. One fo
 >   * [PM2](#PM2)
 >   * [Commands](#commands)
 >* [Mobile](#mobile)
+>   * [iOS](#ios)
+>   * [Android](#android)
 
 
 ## Development
