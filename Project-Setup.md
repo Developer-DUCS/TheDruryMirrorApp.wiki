@@ -85,6 +85,7 @@ Run this command to start the production build.
 
 ### Android
 The first step in the android project setup is making sure you install a compatible emulator from the android studio device manager. If you already have a API level 33 android emulator, you may skip this step.
+
 * Install [Android Studio](https://developer.android.com/studio)
 * Open Android Studio
 * Open Device Manager
@@ -99,14 +100,18 @@ The first step in the android project setup is making sure you install a compati
 * Click "Next"
 * Leave the default settings
 * Click Finish
+
 Second, set up the project on VSCode or a similar editor.
+
 * [Install VSCode](https://code.visualstudio.com/download)
 * Create a folder where you can access this project
 * Open VScode, Click `Terminal` then `New Terminal`
 * Do `gh repo clone Developer-DUCS/TheDruryMirrorApp`
 * Switch to the Mobile-App-Prod branch
+
 You should now have all the project requirements for the project.
 Third, set up the capacitor requirements
+
 * Run `npm install --force` to install all the node modules
 * Run `npx cap sync` to sync files with the capacitor module
 * Run `npx cap add android` to add the capacitor android app
