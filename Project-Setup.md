@@ -78,3 +78,9 @@ Run this command to start the production build.
 * MYSQL_DB= `<MySQL DATABASE NAME>`
 * MYSQL_PORT= `<MySQL PORT>`
 * MY_ENVIRONMENT= `production`
+
+## Mobile
+
+### iOS
+
+### Android
