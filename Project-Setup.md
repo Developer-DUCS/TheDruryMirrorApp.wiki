@@ -33,6 +33,7 @@ The .env needs to be put in `/drury_mirror_portal` directory. The file needs to 
 * NEXTAUTH_URL= `<http://localhost:3000/>`
 * NEXT_PUBLIC_API_PATH= `<Leave blank>`
 * SENDGRID_API_KEY= `<sendGrid API Key>`
+* JWT_SECRET= `<your secret>
 * MYSQL_HOST= `<MySQL HOST IP>`
 * MYSQL_USER= `<MySQL WORKBENCH USER NAME>`
 * MYSQL_PASS= `<MySQL WORKBENCH USER PASSWORD>`
@@ -72,6 +73,7 @@ Run this command to start the production build.
 * NEXTAUTH_URL= `<http://localhost:3000/>`
 * NEXT_PUBLIC_API_PATH= `<Leave blank>`
 * SENDGRID_API_KEY= `<sendGrid API Key>`
+* JWT_SECRET= `<your secret>
 * MYSQL_HOST= `<MySQL HOST IP>`
 * MYSQL_USER= `<MySQL USER NAME>`
 * MYSQL_PASS= `<MySQL USER PASSWORD>`
