@@ -71,12 +71,19 @@ This is the configuration for Ngnix
 
 ### PM2
 
-* TODO
+* 
 
 ### MySQL
 
+* Navigate to the SQL folder in the project or where the mySQL scripts are.
 * Login into MySQL server
-* TODO
+   * `mysql -u du_mirror -p
+   * Enter the password
+* `CREATE DATABASE du_mirror;`
+* `USE du_mirror;`
+* `SOURCE mirror.sql;` Builds the database and all the tables needed
+* `SOURCE testvalues.sql` or `SOURCE presentation.sql` or `SOURCE <your own script>`
+
 
 ### .env
 
