@@ -129,6 +129,7 @@ Third, set up the capacitor requirements
 
 * In VSCode, run the following commands in your terminal:
    * Run `npm install --force` to install all the node modules
+   * Run `npm run dev` to start the node server
    * Run `npx cap sync` to sync files with the capacitor module
    * Run `npx cap add android` to add the capacitor android app
    * Run `npx cap open android` to open Android Studio
