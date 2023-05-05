@@ -84,6 +84,13 @@ Run this command to start the production build.
 ## Mobile
 
 ### iOS
+To start you must be in the `Mobile-App-Prod` branch.
+
+* Start the next node server (Development Steps Above)
+* Run the command `npx cap -h`. This command brings up the help menu and it useful to follow
+* Run the command `npx cap sync`
+* 
+
 
 ### Android
 The first step in the android project setup is making sure you install a compatible emulator from the android studio device manager. If you already have a API level 33 android emulator, you may skip this step.
