@@ -89,7 +89,11 @@ To start you must be in the `Mobile-App-Prod` branch.
 * Start the next node server (Development Steps Above)
 * Run the command `npx cap -h`. This command brings up the help menu and it useful to follow
 * Run the command `npx cap sync`
-* 
+* Run `ipconfig getifaddr en0` to get your IP address
+* Copy and paste the IP address and paste it into the `capacitor.config.json` - `url: "https://<Your IP>:3000"`
+* Run the command `npx cap run ios` (Home Brew & Cocoapods need to be installed)
+     * Make sure xcode is installed and completely updated.
+* Once ran xcode and the simulator will launch, just wait for the files build and then select the play button.
 
 
 ### Android
