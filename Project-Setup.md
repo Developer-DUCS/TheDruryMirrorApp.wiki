@@ -118,6 +118,12 @@ To start you must be in the `Mobile-App-Prod` branch.
 * Xcode and the simulator will launch, just wait for the files to be indexed. 
 * Make sure a device is selected, then select the play button.
 
+Launch on physical iPhone
+* Make sure phone is in developer mode
+* Plug phone into computer
+* Select the correct device 
+* Select Run 
+
 ### Android
 The first step in the android project setup is making sure you install a compatible emulator from the android studio device manager. If you already have a API level 33 android emulator, you may skip this step.
 
