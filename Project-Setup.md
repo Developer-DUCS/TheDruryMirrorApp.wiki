@@ -86,7 +86,7 @@ Run this command to start the production build.
 ### iOS
 To start you must be in the `Mobile-App-Prod` branch.
 
-* Make sure xcode is installed and completely updated.
+* Make sure Xcode is installed and completely updated.
 * Run `ipconfig getifaddr en0` to get your IP address.
 * Copy and paste the IP address and paste it into the `capacitor.config.json` - `url: "https://<Your IP>:3000"`
 * Start the next node server (Development Steps Above).
