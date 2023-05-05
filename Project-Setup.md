@@ -30,16 +30,18 @@ In order for this project to work there must be a MySQL database built with valu
 
 ### .env
 The .env needs to be put in `/drury_mirror_portal` directory. The file needs to contain these elements below with the correct values.
-* NEXTAUTH_URL= `<http://localhost:3000/>`
-* NEXT_PUBLIC_API_PATH= `<Leave blank>`
-* SENDGRID_API_KEY= `<sendGrid API Key>`
-* JWT_SECRET= `<your secret>`
-* MYSQL_HOST= `<MySQL HOST IP>`
-* MYSQL_USER= `<MySQL WORKBENCH USER NAME>`
-* MYSQL_PASS= `<MySQL WORKBENCH USER PASSWORD>`
-* MYSQL_DB= `<MySQL DATABASE NAME>`
-* MYSQL_PORT= `<MySQL PORT>`
-* MY_ENVIRONMENT= `development`
+<pre><code>NEXTAUTH_URL=http://localhost:3000/
+NEXT_PUBLIC_API_PATH=
+SENDGRID_API_KEY=SENDGRID_API_KEY
+JWT_SECRET=YOUR_SECRET
+MYSQL_HOST=MySQL_HOST IP
+MYSQL_USER=MySQL_WORKBENCH_USER_NAME
+MYSQL_PASS=MySQL_WORKBENCH_USER_PASSWORD
+MYSQL_DB=MySQL_DATABASE_NAME
+MYSQL_PORT=MySQL_PORT
+MY_ENVIRONMENT=development </pre></code>
+
+* Replace everything that is Capitalized with your values.  
 
 ### Commands
 
@@ -56,8 +58,16 @@ Run this command to start the production build.
 * `npm run build`
 
 ### Ngnix
-
-* TODO
+This is the configuration for Ngnix  
+<pre><code>location /mirror/ {  
+    proxy_pass http://localhost:3230/;  
+    proxy_set_header Upgrade $http_upgrade;  
+    proxy_set_header Connection 'upgrade';  
+    proxy_set_header Host $host; 
+    proxy_set_header X-Real-IP $remote_addr;  
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;  
+    proxy_set_header X-Forwarded-Proto $scheme;  
+}</pre></code>
 
 ### PM2
 
@@ -70,16 +80,18 @@ Run this command to start the production build.
 
 ### .env
 
-* NEXTAUTH_URL= `<http://localhost:3000/>`
-* NEXT_PUBLIC_API_PATH= `<Leave blank>`
-* SENDGRID_API_KEY= `<sendGrid API Key>`
-* JWT_SECRET= `<your secret>`
-* MYSQL_HOST= `<MySQL HOST IP>`
-* MYSQL_USER= `<MySQL USER NAME>`
-* MYSQL_PASS= `<MySQL USER PASSWORD>`
-* MYSQL_DB= `<MySQL DATABASE NAME>`
-* MYSQL_PORT= `<MySQL PORT>`
-* MY_ENVIRONMENT= `production`
+<pre><code>NEXTAUTH_URL=http://mcs.drury.edu/mirror
+NEXT_PUBLIC_API_PATH=mirror
+SENDGRID_API_KEY=SENDGRID_API_KEY
+JWT_SECRET=YOUR_SECRET
+MYSQL_HOST=MYSQL_HOST_IP
+MYSQL_USER=MYSQL_WORKBENCH_USER_NAME
+MYSQL_PASS=MYSQL_WORKBENCH_USER_PASSWORD
+MYSQL_DB=MySQL_DATABASE_NAME
+MYSQL_PORT=MySQL_PORT
+MY_ENVIRONMENT=production </pre></code>
+
+* Replace everything that is Capitalized with your values. 
 
 ## Mobile
 
