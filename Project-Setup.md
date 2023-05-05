@@ -86,16 +86,16 @@ Run this command to start the production build.
 ### iOS
 To start you must be in the `Mobile-App-Prod` branch.
 
-* Start the next node server (Development Steps Above)
-* Run the command `npx cap -h`. This command brings up the help menu and it useful to follow
-* Run the command `npx cap copy`
-* Run `ipconfig getifaddr en0` to get your IP address
+* Make sure xcode is installed and completely updated.
+* Run `ipconfig getifaddr en0` to get your IP address.
 * Copy and paste the IP address and paste it into the `capacitor.config.json` - `url: "https://<Your IP>:3000"`
-* Run the command `npx cap sync`
+* Start the next node server (Development Steps Above).
+* Run the command `npx cap -h`. This command brings up the help menu and it useful to follow.
+* Run the command `npx cap copy`.
+* Run the command `npx cap sync`.
 * Run the command `npx cap run ios` (Home Brew & Cocoapods need to be installed)
-     * Make sure xcode is installed and completely updated.
-* Once ran xcode and the simulator will launch, just wait for the files build and then select the play button.
-
+* Xcode and the simulator will launch, just wait for the files to be indexed. 
+* Make sure a device is selected, then select the play button.
 
 ### Android
 The first step in the android project setup is making sure you install a compatible emulator from the android studio device manager. If you already have a API level 33 android emulator, you may skip this step.
