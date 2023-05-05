@@ -71,7 +71,9 @@ This is the configuration for Ngnix
 
 ### PM2
 
-* 
+* `pm2 start npm --name my-project -- run start`
+* `pm2 status` will show the current projects, make note of the ID's
+* `pm2 stop <ID>` will stop that particular project
 
 ### MySQL
 
