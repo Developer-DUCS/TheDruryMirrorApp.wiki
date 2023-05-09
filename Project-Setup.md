@@ -8,7 +8,7 @@ The page gives instructions on how to setup the 2 different environments. One fo
 >   * [Commands](#commands)
 >* [Production](#production)
 >   * [MySQL](#mysql)
->   * [Prod .env](#prod.env)
+>   * [Prod .env](#prod-env)
 >   * [Ngnix](#ngix)
 >   * [PM2](#PM2)
 >   * [Commands](#commands)
