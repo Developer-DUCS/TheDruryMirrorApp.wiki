@@ -4,7 +4,7 @@ The page gives instructions on how to setup the 2 different environments. One fo
 # Table of Contents
 >* [Development](#development)
 >   * [MySQL Setup](#mysql-setup)
->   * [.env](.env)
+>   * [dev .env](dev .env)
 >   * [Commands](#commands)
 >* [Production](#production)
 >   * [MySQL](#mysql)
@@ -28,7 +28,7 @@ In order for this project to work there must be a MySQL database built with valu
   * Rerun the `mirror.sql` file
 * Run the `testvalues.sql` file to quickly populate the database
 
-### .env
+### Dev env
 The .env needs to be put in `/drury_mirror_portal` directory. The file needs to contain these elements below with the correct values.
 
 Replace the values of these in .env file
