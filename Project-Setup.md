@@ -28,7 +28,10 @@ In order for this project to work there must be a MySQL database built with valu
   * Rerun the `mirror.sql` file
 * Run the `testvalues.sql` file to quickly populate the database
 
-### Replace the values of these in .env file
+### .env
+The .env needs to be put in `/drury_mirror_portal` directory. The file needs to contain these elements below with the correct values.
+
+Replace the values of these in .env file
 * SENDGRID_API_KEY
 * JWT_SECRET
 * MYSQL_HOST
@@ -37,8 +40,6 @@ In order for this project to work there must be a MySQL database built with valu
 * MYSQL_DB
 * MYSQL_PORT 
 
-### .env
-The .env needs to be put in `/drury_mirror_portal` directory. The file needs to contain these elements below with the correct values.
 <pre><code>NEXTAUTH_URL=http://localhost:3000/
 NEXT_PUBLIC_API_PATH= keep empty
 SENDGRID_API_KEY= sendgrid api key
