@@ -134,6 +134,7 @@ To start you must be in the `Mobile-App-Prod` branch.
 * Make sure a device is selected, then select the play button.
 
 Launch on physical iPhone
+* #### Make sure the phone is on the same network and subnet as the computer you are using.
 * Make sure phone is in developer mode
 * Plug phone into computer
 * Select the correct device 
