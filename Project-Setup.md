@@ -28,20 +28,27 @@ In order for this project to work there must be a MySQL database built with valu
   * Rerun the `mirror.sql` file
 * Run the `testvalues.sql` file to quickly populate the database
 
+### Replace the values of these in .env file
+* SENDGRID_API_KEY
+* JWT_SECRET
+* MYSQL_HOST
+* MYSQL_USER
+* MYSQL_PASS
+* MYSQL_DB
+* MYSQL_PORT 
+
 ### .env
 The .env needs to be put in `/drury_mirror_portal` directory. The file needs to contain these elements below with the correct values.
 <pre><code>NEXTAUTH_URL=http://localhost:3000/
-NEXT_PUBLIC_API_PATH=
-SENDGRID_API_KEY=SENDGRID_API_KEY
-JWT_SECRET=YOUR_SECRET
-MYSQL_HOST=MySQL_HOST IP
-MYSQL_USER=MySQL_WORKBENCH_USER_NAME
-MYSQL_PASS=MySQL_WORKBENCH_USER_PASSWORD
-MYSQL_DB=MySQL_DATABASE_NAME
-MYSQL_PORT=MySQL_PORT
-MY_ENVIRONMENT=development </pre></code>
-
-* Replace everything that is Capitalized with your values.  
+NEXT_PUBLIC_API_PATH= keep empty
+SENDGRID_API_KEY= sendgrid api key
+JWT_SECRET= the secret key
+MYSQL_HOST= your mysql IP
+MYSQL_USER= your mysql workbench username
+MYSQL_PASS=your mysql workbench password
+MYSQL_DB= your mysql database name
+MYSQL_PORT= your mysql port
+MY_ENVIRONMENT=development </pre></code> 
 
 ### Commands
 
