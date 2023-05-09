@@ -95,20 +95,27 @@ This is the configuration for Ngnix
 * `SOURCE testvalues.sql` or `SOURCE presentation.sql` or `SOURCE <your own script>`
 
 
-### .env
+### Prod .env
+
+Replace the values of these in .env file
+* SENDGRID_API_KEY
+* JWT_SECRET
+* MYSQL_HOST
+* MYSQL_USER
+* MYSQL_PASS
+* MYSQL_DB
+* MYSQL_PORT 
 
 <pre><code>NEXTAUTH_URL=http://mcs.drury.edu/mirror
 NEXT_PUBLIC_API_PATH=mirror
-SENDGRID_API_KEY=SENDGRID_API_KEY
-JWT_SECRET=YOUR_SECRET
-MYSQL_HOST=MYSQL_HOST_IP
-MYSQL_USER=MYSQL_WORKBENCH_USER_NAME
-MYSQL_PASS=MYSQL_WORKBENCH_USER_PASSWORD
-MYSQL_DB=MySQL_DATABASE_NAME
-MYSQL_PORT=MySQL_PORT
+SENDGRID_API_KEY= sendgrid api key
+JWT_SECRET= the secret key
+MYSQL_HOST= server mysql IP
+MYSQL_USER= server mysql username
+MYSQL_PASS= server mysql password
+MYSQL_DB= server mysql name
+MYSQL_PORT= server mysql port
 MY_ENVIRONMENT=production </pre></code>
-
-* Replace everything that is Capitalized with your values. 
 
 ## Mobile
 
