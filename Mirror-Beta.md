@@ -1,7 +1,7 @@
 ## The Drury Mirror portal
 
-[URL](https://mcs.drury.edu/mirror)
+This is the URL to the Web Portal.
+* [URL](https://mcs.drury.edu/mirror)
 
-[Demo](https://www.youtube.com/watch?v=Q0vxbc53QRQ)
-
-## Images
+Video Walkthrough/demo of the portal and app.
+* [Demo](https://www.youtube.com/watch?v=Q0vxbc53QRQ)
