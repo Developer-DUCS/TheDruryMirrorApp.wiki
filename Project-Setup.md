@@ -4,11 +4,11 @@ The page gives instructions on how to setup the 2 different environments. One fo
 # Table of Contents
 >* [Development](#development)
 >   * [MySQL Setup](#mysql-setup)
->   * [dev .env](dev .env)
+>   * [Dev .env](#dev-env)
 >   * [Commands](#commands)
 >* [Production](#production)
 >   * [MySQL](#mysql)
->   * [.env](.env)
+>   * [Prod .env](#prod.env)
 >   * [Ngnix](#ngix)
 >   * [PM2](#PM2)
 >   * [Commands](#commands)
